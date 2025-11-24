@@ -1,0 +1,1749 @@
+[2025-07-30 17:30:21] Attempting database connection...
+[2025-07-30 17:30:21] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-07-30 17:30:21] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-07-30 17:30:21] Database connection test successful
+[2025-07-30 17:30:21] Database connection established successfully
+[2025-07-30 17:30:21] Index - Session status: 2
+[2025-07-30 17:30:21] Index - Session ID: d6d7a24d9b2534fc89ff8fd37a5dffe4
+[2025-07-30 17:30:21] Index - Session data: Array
+(
+)
+
+[2025-07-30 17:30:21] Attempting database connection...
+[2025-07-30 17:30:21] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-07-30 17:30:21] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-07-30 17:30:21] Database connection test successful
+[2025-07-30 17:30:21] Database connection established successfully
+[2025-07-30 17:30:21] Index - Session status: 2
+[2025-07-30 17:30:21] Index - Session ID: d6d7a24d9b2534fc89ff8fd37a5dffe4
+[2025-07-30 17:30:21] Index - Session data: Array
+(
+)
+
+[2025-07-30 17:30:25] Attempting database connection...
+[2025-07-30 17:30:25] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-07-30 17:30:25] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-07-30 17:30:25] Database connection test successful
+[2025-07-30 17:30:25] Database connection established successfully
+[2025-07-30 17:30:25] Index - Session status: 2
+[2025-07-30 17:30:25] Index - Session ID: d6d7a24d9b2534fc89ff8fd37a5dffe4
+[2025-07-30 17:30:25] Index - Session data: Array
+(
+)
+
+[2025-07-30 17:30:28] Attempting database connection...
+[2025-07-30 17:30:28] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-07-30 17:30:28] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-07-30 17:30:28] Database connection test successful
+[2025-07-30 17:30:28] Database connection established successfully
+[2025-07-30 17:30:28] Index - Session status: 2
+[2025-07-30 17:30:28] Index - Session ID: d6d7a24d9b2534fc89ff8fd37a5dffe4
+[2025-07-30 17:30:28] Index - Session data: Array
+(
+)
+
+[2025-07-30 17:30:49] Attempting database connection...
+[2025-07-30 17:30:49] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-07-30 17:30:49] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-07-30 17:30:49] Database connection test successful
+[2025-07-30 17:30:49] Database connection established successfully
+[2025-07-30 17:30:49] Auth class - Session ID: d6d7a24d9b2534fc89ff8fd37a5dffe4
+[2025-07-30 17:30:50] Attempting database connection...
+[2025-07-30 17:30:50] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-07-30 17:30:50] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-07-30 17:30:50] Database connection test successful
+[2025-07-30 17:30:50] Database connection established successfully
+[2025-07-30 17:30:50] Index - Session status: 2
+[2025-07-30 17:30:50] Index - Session ID: d6d7a24d9b2534fc89ff8fd37a5dffe4
+[2025-07-30 17:30:50] Index - Session data: Array
+(
+    [user_id] => 6
+    [user_name] => uwru
+    [user_email] => hifshhus12@gmail.com
+)
+
+[2025-08-02 08:37:43] Attempting database connection...
+[2025-08-02 08:37:43] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:37:43] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:37:43] Database connection test successful
+[2025-08-02 08:37:43] Database connection established successfully
+[2025-08-02 08:42:29] Attempting database connection...
+[2025-08-02 08:42:29] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:42:29] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:42:29] Database connection test successful
+[2025-08-02 08:42:29] Database connection established successfully
+[2025-08-02 08:43:08] Attempting database connection...
+[2025-08-02 08:43:08] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:43:08] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:43:08] Database connection test successful
+[2025-08-02 08:43:08] Database connection established successfully
+[2025-08-02 08:43:57] Attempting database connection...
+[2025-08-02 08:43:57] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:43:57] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:43:57] Database connection test successful
+[2025-08-02 08:43:57] Database connection established successfully
+[2025-08-02 08:43:57] Auth class - Session ID: 
+[2025-08-02 08:43:57] Initializing Product class\n[2025-08-02 08:43:57] Database connection successful\n[2025-08-02 08:43:57] Initializing Product class\n[2025-08-02 08:43:57] Database connection successful\n[2025-08-02 08:54:14] Attempting database connection...
+[2025-08-02 08:54:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:54:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:54:14] Database connection test successful
+[2025-08-02 08:54:14] Database connection established successfully
+[2025-08-02 08:54:14] Attempting database connection...
+[2025-08-02 08:54:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:54:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:54:14] Database connection test successful
+[2025-08-02 08:54:14] Database connection established successfully
+[2025-08-02 08:54:26] Attempting database connection...
+[2025-08-02 08:54:26] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:54:26] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:54:26] Database connection test successful
+[2025-08-02 08:54:26] Database connection established successfully
+[2025-08-02 08:54:26] Auth class - Session ID: e2e6a4349537ddd06826abb95285196b
+[2025-08-02 08:54:26] Registration attempt started
+[2025-08-02 08:54:26] POST data: Array
+(
+    [name] => Utkarsh Saxena
+    [email] => utkarshsxn12@gmail.com
+    [phone] => 9235270063
+    [password] => 12345678
+    [confirm-password] => 12345678
+    [terms] => on
+)
+
+[2025-08-02 08:54:26] Session data: Array
+(
+    [last_regeneration] => 1754124854
+    [csrf_token] => c542bb02bd396ed5543fde2f5ba7bb86bef9f396b9221c03cab0a898e363ae07
+)
+
+[2025-08-02 08:54:26] Registration result: Array
+(
+    [success] => 1
+    [message] => Registration successful
+)
+
+[2025-08-02 08:54:26] Attempting database connection...
+[2025-08-02 08:54:26] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 08:54:26] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 08:54:26] Database connection test successful
+[2025-08-02 08:54:26] Database connection established successfully
+[2025-08-02 09:01:51] Attempting database connection...
+[2025-08-02 09:01:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:01:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:01:51] Database connection test successful
+[2025-08-02 09:01:51] Database connection established successfully
+Test write
+[2025-08-02 11:20:51] Attempting database connection...
+[2025-08-02 11:20:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:20:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:20:51] Database connection test successful
+[2025-08-02 11:20:51] Database connection established successfully
+[2025-08-02 11:20:51] Auth class - Session ID: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:20:51] Login process - Session ID: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:20:51] Attempting database connection...
+[2025-08-02 11:20:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:20:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:20:51] Database connection test successful
+[2025-08-02 11:20:51] Database connection established successfully
+[2025-08-02 11:21:00] Attempting database connection...
+[2025-08-02 11:21:00] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:00] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:00] Database connection test successful
+[2025-08-02 11:21:00] Database connection established successfully
+[2025-08-02 11:21:00] Auth class - Session ID: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:21:00] Login process - Session ID: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:21:00] Attempting database connection...
+[2025-08-02 11:21:00] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:00] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:00] Database connection test successful
+[2025-08-02 11:21:00] Database connection established successfully
+[2025-08-02 11:21:00] Initializing Product class\n[2025-08-02 11:21:00] Database connection successful\n[2025-08-02 11:21:00] Session status: 2
+[2025-08-02 11:21:00] Session ID: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:21:00] Session data: Array
+(
+    [last_regeneration] => 1754126451
+    [csrf_token] => 98d806787528594d87b39ba72b994d26daae79f3945ca4e54f425a0f4e2ee431
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:21:00] User ID: 2
+[2025-08-02 11:21:00] Initializing Product class for user 2
+[2025-08-02 11:21:00] Initializing Product class\n[2025-08-02 11:21:00] No PDO provided, requiring database.php\n[2025-08-02 11:21:00] Database connection successful\n[2025-08-02 11:21:00] Fetching products for user ID: 2
+[2025-08-02 11:21:00] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 11:21:00] Number of products found: 2
+[2025-08-02 11:21:00] Successfully retrieved 2 products for user 2
+[2025-08-02 11:21:00] Product IDs: 2, 1
+[2025-08-02 11:21:04] Attempting database connection...
+[2025-08-02 11:21:04] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:04] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:04] Database connection test successful
+[2025-08-02 11:21:04] Database connection established successfully
+[2025-08-02 11:21:04] [INFO] Index - Session status: 2
+[2025-08-02 11:21:04] [INFO] Index - Session ID: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:21:04] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126451
+    [csrf_token] => 98d806787528594d87b39ba72b994d26daae79f3945ca4e54f425a0f4e2ee431
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:21:07] Attempting database connection...
+[2025-08-02 11:21:07] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:07] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:07] Database connection test successful
+[2025-08-02 11:21:07] Database connection established successfully
+[2025-08-02 11:21:07] Initializing Product class\n[2025-08-02 11:21:07] Database connection successful\n[2025-08-02 11:21:07] Initializing Product class\n[2025-08-02 11:21:07] Database connection successful\n[2025-08-02 11:21:12] Attempting database connection...
+[2025-08-02 11:21:12] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:12] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:12] Database connection test successful
+[2025-08-02 11:21:12] Database connection established successfully
+[2025-08-02 11:21:12] Initializing Product class\n[2025-08-02 11:21:12] Database connection successful\n[2025-08-02 11:21:12] Initializing Product class\n[2025-08-02 11:21:12] Database connection successful\n[2025-08-02 11:21:25] Logout - Session ID before logout: octp4fvkv3geb9ighgkbgdcvje
+[2025-08-02 11:21:25] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754126451
+    [csrf_token] => 98d806787528594d87b39ba72b994d26daae79f3945ca4e54f425a0f4e2ee431
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:21:25] Logout - Session destroyed\n[2025-08-02 11:21:25] Attempting database connection...
+[2025-08-02 11:21:25] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:25] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:25] Database connection test successful
+[2025-08-02 11:21:25] Database connection established successfully
+[2025-08-02 11:21:25] [INFO] Index - Session status: 2
+[2025-08-02 11:21:25] [INFO] Index - Session ID: gpg60dth6ahtan2f86rq3cshtk
+[2025-08-02 11:21:25] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126485
+    [csrf_token] => a286242bc5d7708da89bd4aa36bab99ad07ba6e06668857d864cd0739baa7932
+)
+
+[2025-08-02 11:21:27] Attempting database connection...
+[2025-08-02 11:21:27] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:27] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:27] Database connection test successful
+[2025-08-02 11:21:27] Database connection established successfully
+[2025-08-02 11:21:47] Attempting database connection...
+[2025-08-02 11:21:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:47] Database connection test successful
+[2025-08-02 11:21:47] Database connection established successfully
+[2025-08-02 11:21:47] Auth class - Session ID: gpg60dth6ahtan2f86rq3cshtk
+[2025-08-02 11:21:47] Registration attempt started
+[2025-08-02 11:21:47] POST data: Array
+(
+    [csrf_token] => a286242bc5d7708da89bd4aa36bab99ad07ba6e06668857d864cd0739baa7932
+    [name] => Utkarsh Saxena
+    [email] => utkarshsxn1234@gmail.com
+    [phone] => 9897758673
+    [password] => 123456789
+    [confirm-password] => 123456789
+    [terms] => on
+)
+
+[2025-08-02 11:21:47] Session data: Array
+(
+    [last_regeneration] => 1754126485
+    [csrf_token] => a286242bc5d7708da89bd4aa36bab99ad07ba6e06668857d864cd0739baa7932
+)
+
+[2025-08-02 11:21:47] Registration result: Array
+(
+    [success] => 1
+    [message] => Registration successful
+)
+
+[2025-08-02 11:21:47] Attempting database connection...
+[2025-08-02 11:21:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:47] Database connection test successful
+[2025-08-02 11:21:47] Database connection established successfully
+[2025-08-02 11:21:47] Initializing Product class\n[2025-08-02 11:21:47] Database connection successful\n[2025-08-02 11:21:47] Session status: 2
+[2025-08-02 11:21:47] Session ID: gpg60dth6ahtan2f86rq3cshtk
+[2025-08-02 11:21:47] Session data: Array
+(
+    [last_regeneration] => 1754126485
+    [csrf_token] => a286242bc5d7708da89bd4aa36bab99ad07ba6e06668857d864cd0739baa7932
+    [user_id] => 3
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn1234@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:21:47] User ID: 3
+[2025-08-02 11:21:47] Initializing Product class for user 3
+[2025-08-02 11:21:47] Initializing Product class\n[2025-08-02 11:21:47] No PDO provided, requiring database.php\n[2025-08-02 11:21:47] Database connection successful\n[2025-08-02 11:21:47] Fetching products for user ID: 3
+[2025-08-02 11:21:47] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 11:21:47] Number of products found: 0
+[2025-08-02 11:21:47] Successfully retrieved 0 products for user 3
+[2025-08-02 11:21:47] No products found for user 3
+[2025-08-02 11:21:51] Attempting database connection...
+[2025-08-02 11:21:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:51] Database connection test successful
+[2025-08-02 11:21:51] Database connection established successfully
+[2025-08-02 11:21:51] [INFO] Index - Session status: 2
+[2025-08-02 11:21:51] [INFO] Index - Session ID: gpg60dth6ahtan2f86rq3cshtk
+[2025-08-02 11:21:51] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126485
+    [csrf_token] => a286242bc5d7708da89bd4aa36bab99ad07ba6e06668857d864cd0739baa7932
+    [user_id] => 3
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn1234@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:21:53] Attempting database connection...
+[2025-08-02 11:21:53] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:53] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:53] Database connection test successful
+[2025-08-02 11:21:53] Database connection established successfully
+[2025-08-02 11:21:53] Initializing Product class\n[2025-08-02 11:21:53] Database connection successful\n[2025-08-02 11:21:53] Initializing Product class\n[2025-08-02 11:21:53] Database connection successful\n[2025-08-02 11:21:57] Attempting database connection...
+[2025-08-02 11:21:57] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:21:57] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:21:57] Database connection test successful
+[2025-08-02 11:21:57] Database connection established successfully
+[2025-08-02 11:21:57] Initializing Product class\n[2025-08-02 11:21:57] Database connection successful\n[2025-08-02 11:21:57] Initializing Product class\n[2025-08-02 11:21:57] Database connection successful\n[2025-08-02 11:22:05] Attempting database connection...
+[2025-08-02 11:22:05] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:05] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:05] Database connection test successful
+[2025-08-02 11:22:05] Database connection established successfully
+[2025-08-02 11:22:05] Initializing Product class\n[2025-08-02 11:22:05] Database connection successful\n[2025-08-02 11:22:05] Initializing Product class\n[2025-08-02 11:22:05] Database connection successful\n[2025-08-02 11:22:14] Attempting database connection...
+[2025-08-02 11:22:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:14] Database connection test successful
+[2025-08-02 11:22:14] Database connection established successfully
+[2025-08-02 11:22:14] Initializing Product class\n[2025-08-02 11:22:14] Database connection successful\n[2025-08-02 11:22:14] Initializing Product class\n[2025-08-02 11:22:14] Database connection successful\n[2025-08-02 11:22:19] Attempting database connection...
+[2025-08-02 11:22:19] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:19] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:19] Database connection test successful
+[2025-08-02 11:22:19] Database connection established successfully
+[2025-08-02 11:22:27] Logout - Session ID before logout: gpg60dth6ahtan2f86rq3cshtk
+[2025-08-02 11:22:27] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754126485
+    [csrf_token] => a286242bc5d7708da89bd4aa36bab99ad07ba6e06668857d864cd0739baa7932
+    [user_id] => 3
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn1234@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:22:27] Logout - Session destroyed\n[2025-08-02 11:22:27] Attempting database connection...
+[2025-08-02 11:22:27] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:27] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:27] Database connection test successful
+[2025-08-02 11:22:27] Database connection established successfully
+[2025-08-02 11:22:27] [INFO] Index - Session status: 2
+[2025-08-02 11:22:27] [INFO] Index - Session ID: 9hjtjghdbai83dmi3t8t5m1d6o
+[2025-08-02 11:22:27] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126547
+    [csrf_token] => d6c06136497356db61bf63c24e2e693b52052fb0fe1518c1556f6a5953cef425
+)
+
+[2025-08-02 11:22:29] Attempting database connection...
+[2025-08-02 11:22:29] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:29] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:29] Database connection test successful
+[2025-08-02 11:22:29] Database connection established successfully
+[2025-08-02 11:22:36] Attempting database connection...
+[2025-08-02 11:22:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:36] Database connection test successful
+[2025-08-02 11:22:36] Database connection established successfully
+[2025-08-02 11:22:36] Auth class - Session ID: 9hjtjghdbai83dmi3t8t5m1d6o
+[2025-08-02 11:22:36] Login process - Session ID: 9hjtjghdbai83dmi3t8t5m1d6o
+[2025-08-02 11:22:36] Attempting database connection...
+[2025-08-02 11:22:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:36] Database connection test successful
+[2025-08-02 11:22:36] Database connection established successfully
+[2025-08-02 11:22:36] Initializing Product class\n[2025-08-02 11:22:36] Database connection successful\n[2025-08-02 11:22:36] Session status: 2
+[2025-08-02 11:22:36] Session ID: 9hjtjghdbai83dmi3t8t5m1d6o
+[2025-08-02 11:22:36] Session data: Array
+(
+    [last_regeneration] => 1754126547
+    [csrf_token] => d6c06136497356db61bf63c24e2e693b52052fb0fe1518c1556f6a5953cef425
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:22:36] User ID: 2
+[2025-08-02 11:22:36] Initializing Product class for user 2
+[2025-08-02 11:22:36] Initializing Product class\n[2025-08-02 11:22:36] No PDO provided, requiring database.php\n[2025-08-02 11:22:36] Database connection successful\n[2025-08-02 11:22:36] Fetching products for user ID: 2
+[2025-08-02 11:22:36] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 11:22:36] Number of products found: 2
+[2025-08-02 11:22:36] Successfully retrieved 2 products for user 2
+[2025-08-02 11:22:36] Product IDs: 2, 1
+[2025-08-02 11:22:38] Attempting database connection...
+[2025-08-02 11:22:38] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:38] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:38] Database connection test successful
+[2025-08-02 11:22:38] Database connection established successfully
+[2025-08-02 11:22:49] Attempting database connection...
+[2025-08-02 11:22:49] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:49] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:49] Database connection test successful
+[2025-08-02 11:22:49] Database connection established successfully
+[2025-08-02 11:22:52] Attempting database connection...
+[2025-08-02 11:22:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:52] Database connection test successful
+[2025-08-02 11:22:52] Database connection established successfully
+[2025-08-02 11:22:55] Attempting database connection...
+[2025-08-02 11:22:55] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:55] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:55] Database connection test successful
+[2025-08-02 11:22:55] Database connection established successfully
+[2025-08-02 11:22:59] Attempting database connection...
+[2025-08-02 11:22:59] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:22:59] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:22:59] Database connection test successful
+[2025-08-02 11:22:59] Database connection established successfully
+[2025-08-02 11:23:03] Logout - Session ID before logout: 9hjtjghdbai83dmi3t8t5m1d6o
+[2025-08-02 11:23:03] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754126547
+    [csrf_token] => d6c06136497356db61bf63c24e2e693b52052fb0fe1518c1556f6a5953cef425
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:23:03] Logout - Session destroyed\n[2025-08-02 11:23:03] Attempting database connection...
+[2025-08-02 11:23:03] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:03] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:03] Database connection test successful
+[2025-08-02 11:23:03] Database connection established successfully
+[2025-08-02 11:23:03] [INFO] Index - Session status: 2
+[2025-08-02 11:23:03] [INFO] Index - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:03] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126583
+    [csrf_token] => 4787e03d0215075beb5f8f2d81871e2232eb2a62018e8487db00c8ae7290f04d
+)
+
+[2025-08-02 11:23:05] Attempting database connection...
+[2025-08-02 11:23:05] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:05] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:05] Database connection test successful
+[2025-08-02 11:23:05] Database connection established successfully
+[2025-08-02 11:23:14] Attempting database connection...
+[2025-08-02 11:23:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:14] Database connection test successful
+[2025-08-02 11:23:14] Database connection established successfully
+[2025-08-02 11:23:14] Auth class - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:14] Login process - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:14] Attempting database connection...
+[2025-08-02 11:23:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:14] Database connection test successful
+[2025-08-02 11:23:14] Database connection established successfully
+[2025-08-02 11:23:23] Attempting database connection...
+[2025-08-02 11:23:23] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:23] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:23] Database connection test successful
+[2025-08-02 11:23:23] Database connection established successfully
+[2025-08-02 11:23:23] Auth class - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:23] Login process - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:23] Attempting database connection...
+[2025-08-02 11:23:23] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:23] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:23] Database connection test successful
+[2025-08-02 11:23:23] Database connection established successfully
+[2025-08-02 11:23:52] Attempting database connection...
+[2025-08-02 11:23:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:52] Database connection test successful
+[2025-08-02 11:23:52] Database connection established successfully
+[2025-08-02 11:23:52] Auth class - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:52] Login process - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:23:52] Attempting database connection...
+[2025-08-02 11:23:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:52] Database connection test successful
+[2025-08-02 11:23:52] Database connection established successfully
+[2025-08-02 11:23:54] Attempting database connection...
+[2025-08-02 11:23:54] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:23:54] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:23:54] Database connection test successful
+[2025-08-02 11:23:54] Database connection established successfully
+[2025-08-02 11:24:12] Attempting database connection...
+[2025-08-02 11:24:12] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:12] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:12] Database connection test successful
+[2025-08-02 11:24:12] Database connection established successfully
+[2025-08-02 11:24:12] Auth class - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:24:12] Registration attempt started
+[2025-08-02 11:24:12] POST data: Array
+(
+    [csrf_token] => 4787e03d0215075beb5f8f2d81871e2232eb2a62018e8487db00c8ae7290f04d
+    [name] => Utkarsh Saxena
+    [email] => utkarshsxn12345@gmail.com
+    [phone] => 8235270063
+    [password] => 12345678
+    [confirm-password] => 12345678
+    [terms] => on
+)
+
+[2025-08-02 11:24:12] Session data: Array
+(
+    [last_regeneration] => 1754126583
+    [csrf_token] => 4787e03d0215075beb5f8f2d81871e2232eb2a62018e8487db00c8ae7290f04d
+)
+
+[2025-08-02 11:24:12] Registration result: Array
+(
+    [success] => 1
+    [message] => Registration successful
+)
+
+[2025-08-02 11:24:12] Attempting database connection...
+[2025-08-02 11:24:12] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:12] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:12] Database connection test successful
+[2025-08-02 11:24:12] Database connection established successfully
+[2025-08-02 11:24:12] Initializing Product class\n[2025-08-02 11:24:12] Database connection successful\n[2025-08-02 11:24:12] Session status: 2
+[2025-08-02 11:24:12] Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:24:12] Session data: Array
+(
+    [last_regeneration] => 1754126583
+    [csrf_token] => 4787e03d0215075beb5f8f2d81871e2232eb2a62018e8487db00c8ae7290f04d
+    [user_id] => 4
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12345@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:24:12] User ID: 4
+[2025-08-02 11:24:12] Initializing Product class for user 4
+[2025-08-02 11:24:12] Initializing Product class\n[2025-08-02 11:24:12] No PDO provided, requiring database.php\n[2025-08-02 11:24:12] Database connection successful\n[2025-08-02 11:24:12] Fetching products for user ID: 4
+[2025-08-02 11:24:12] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 11:24:12] Number of products found: 0
+[2025-08-02 11:24:12] Successfully retrieved 0 products for user 4
+[2025-08-02 11:24:12] No products found for user 4
+[2025-08-02 11:24:14] Attempting database connection...
+[2025-08-02 11:24:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:14] Database connection test successful
+[2025-08-02 11:24:14] Database connection established successfully
+[2025-08-02 11:24:17] Attempting database connection...
+[2025-08-02 11:24:17] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:17] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:17] Database connection test successful
+[2025-08-02 11:24:17] Database connection established successfully
+[2025-08-02 11:24:17] [INFO] Index - Session status: 2
+[2025-08-02 11:24:17] [INFO] Index - Session ID: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:24:17] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126583
+    [csrf_token] => 4787e03d0215075beb5f8f2d81871e2232eb2a62018e8487db00c8ae7290f04d
+    [user_id] => 4
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12345@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:24:18] Attempting database connection...
+[2025-08-02 11:24:18] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:18] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:18] Database connection test successful
+[2025-08-02 11:24:18] Database connection established successfully
+[2025-08-02 11:24:18] Initializing Product class\n[2025-08-02 11:24:18] Database connection successful\n[2025-08-02 11:24:18] Initializing Product class\n[2025-08-02 11:24:18] Database connection successful\n[2025-08-02 11:24:24] Attempting database connection...
+[2025-08-02 11:24:24] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:24] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:24] Database connection test successful
+[2025-08-02 11:24:24] Database connection established successfully
+[2025-08-02 11:24:24] Initializing Product class\n[2025-08-02 11:24:24] Database connection successful\n[2025-08-02 11:24:24] Initializing Product class\n[2025-08-02 11:24:24] Database connection successful\n[2025-08-02 11:24:31] Attempting database connection...
+[2025-08-02 11:24:31] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:31] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:31] Database connection test successful
+[2025-08-02 11:24:31] Database connection established successfully
+[2025-08-02 11:24:31] Initializing Product class\n[2025-08-02 11:24:31] Database connection successful\n[2025-08-02 11:24:31] Initializing Product class\n[2025-08-02 11:24:31] Database connection successful\n[2025-08-02 11:24:36] Attempting database connection...
+[2025-08-02 11:24:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:36] Database connection test successful
+[2025-08-02 11:24:36] Database connection established successfully
+[2025-08-02 11:24:36] Initializing Product class\n[2025-08-02 11:24:36] Database connection successful\n[2025-08-02 11:24:36] Initializing Product class\n[2025-08-02 11:24:36] Database connection successful\n[2025-08-02 11:24:39] Attempting database connection...
+[2025-08-02 11:24:39] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:39] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:39] Database connection test successful
+[2025-08-02 11:24:39] Database connection established successfully
+[2025-08-02 11:24:39] Initializing Product class\n[2025-08-02 11:24:39] Database connection successful\n[2025-08-02 11:24:39] Initializing Product class\n[2025-08-02 11:24:39] Database connection successful\n[2025-08-02 11:24:45] Attempting database connection...
+[2025-08-02 11:24:45] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:45] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:45] Database connection test successful
+[2025-08-02 11:24:45] Database connection established successfully
+[2025-08-02 11:24:45] Initializing Product class\n[2025-08-02 11:24:45] Database connection successful\n[2025-08-02 11:24:45] Initializing Product class\n[2025-08-02 11:24:45] Database connection successful\n[2025-08-02 11:24:52] Attempting database connection...
+[2025-08-02 11:24:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:52] Database connection test successful
+[2025-08-02 11:24:52] Database connection established successfully
+[2025-08-02 11:24:53] Attempting database connection...
+[2025-08-02 11:24:53] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:24:53] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:24:53] Database connection test successful
+[2025-08-02 11:24:53] Database connection established successfully
+[2025-08-02 11:25:00] Logout - Session ID before logout: 3cf8n0fgukdgdhnu65rnlcmv2p
+[2025-08-02 11:25:00] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754126583
+    [csrf_token] => 4787e03d0215075beb5f8f2d81871e2232eb2a62018e8487db00c8ae7290f04d
+    [user_id] => 4
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12345@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:25:00] Logout - Session destroyed\n[2025-08-02 11:25:00] Attempting database connection...
+[2025-08-02 11:25:00] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:00] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:00] Database connection test successful
+[2025-08-02 11:25:00] Database connection established successfully
+[2025-08-02 11:25:00] [INFO] Index - Session status: 2
+[2025-08-02 11:25:00] [INFO] Index - Session ID: otv7th99fpl7gsh83t4q6k8vke
+[2025-08-02 11:25:00] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126700
+    [csrf_token] => ea821206c4acdb5a3629cad91b29f679219463172bac8d94e214ea05cd5708b3
+)
+
+[2025-08-02 11:25:03] Attempting database connection...
+[2025-08-02 11:25:03] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:03] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:03] Database connection test successful
+[2025-08-02 11:25:03] Database connection established successfully
+[2025-08-02 11:25:10] Attempting database connection...
+[2025-08-02 11:25:10] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:10] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:10] Database connection test successful
+[2025-08-02 11:25:10] Database connection established successfully
+[2025-08-02 11:25:10] Auth class - Session ID: otv7th99fpl7gsh83t4q6k8vke
+[2025-08-02 11:25:10] Login process - Session ID: otv7th99fpl7gsh83t4q6k8vke
+[2025-08-02 11:25:10] Attempting database connection...
+[2025-08-02 11:25:10] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:10] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:10] Database connection test successful
+[2025-08-02 11:25:10] Database connection established successfully
+[2025-08-02 11:25:10] Initializing Product class\n[2025-08-02 11:25:10] Database connection successful\n[2025-08-02 11:25:10] Session status: 2
+[2025-08-02 11:25:10] Session ID: otv7th99fpl7gsh83t4q6k8vke
+[2025-08-02 11:25:10] Session data: Array
+(
+    [last_regeneration] => 1754126700
+    [csrf_token] => ea821206c4acdb5a3629cad91b29f679219463172bac8d94e214ea05cd5708b3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:25:10] User ID: 2
+[2025-08-02 11:25:10] Initializing Product class for user 2
+[2025-08-02 11:25:10] Initializing Product class\n[2025-08-02 11:25:10] No PDO provided, requiring database.php\n[2025-08-02 11:25:10] Database connection successful\n[2025-08-02 11:25:10] Fetching products for user ID: 2
+[2025-08-02 11:25:10] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 11:25:10] Number of products found: 2
+[2025-08-02 11:25:10] Successfully retrieved 2 products for user 2
+[2025-08-02 11:25:10] Product IDs: 2, 1
+[2025-08-02 11:25:13] Attempting database connection...
+[2025-08-02 11:25:13] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:13] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:13] Database connection test successful
+[2025-08-02 11:25:13] Database connection established successfully
+[2025-08-02 11:25:17] Attempting database connection...
+[2025-08-02 11:25:17] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:17] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:17] Database connection test successful
+[2025-08-02 11:25:17] Database connection established successfully
+[2025-08-02 11:25:20] Logout - Session ID before logout: otv7th99fpl7gsh83t4q6k8vke
+[2025-08-02 11:25:20] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754126700
+    [csrf_token] => ea821206c4acdb5a3629cad91b29f679219463172bac8d94e214ea05cd5708b3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:25:20] Logout - Session destroyed\n[2025-08-02 11:25:20] Attempting database connection...
+[2025-08-02 11:25:20] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:20] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:20] Database connection test successful
+[2025-08-02 11:25:20] Database connection established successfully
+[2025-08-02 11:25:20] [INFO] Index - Session status: 2
+[2025-08-02 11:25:20] [INFO] Index - Session ID: dcihrcklle78n5a60v73cd4rif
+[2025-08-02 11:25:20] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126720
+    [csrf_token] => 7f9b6edbd28075df80ccf0743adb92a211380b81d6ea9659dae96e2186b91851
+)
+
+[2025-08-02 11:25:22] Attempting database connection...
+[2025-08-02 11:25:22] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:22] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:22] Database connection test successful
+[2025-08-02 11:25:22] Database connection established successfully
+[2025-08-02 11:25:33] Attempting database connection...
+[2025-08-02 11:25:33] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:33] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:33] Database connection test successful
+[2025-08-02 11:25:33] Database connection established successfully
+[2025-08-02 11:25:33] Auth class - Session ID: dcihrcklle78n5a60v73cd4rif
+[2025-08-02 11:25:33] Login process - Session ID: dcihrcklle78n5a60v73cd4rif
+[2025-08-02 11:25:33] Attempting database connection...
+[2025-08-02 11:25:33] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:33] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:33] Database connection test successful
+[2025-08-02 11:25:33] Database connection established successfully
+[2025-08-02 11:25:33] Initializing Product class\n[2025-08-02 11:25:33] Database connection successful\n[2025-08-02 11:25:33] Session status: 2
+[2025-08-02 11:25:33] Session ID: dcihrcklle78n5a60v73cd4rif
+[2025-08-02 11:25:33] Session data: Array
+(
+    [last_regeneration] => 1754126720
+    [csrf_token] => 7f9b6edbd28075df80ccf0743adb92a211380b81d6ea9659dae96e2186b91851
+    [user_id] => 4
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12345@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:25:33] User ID: 4
+[2025-08-02 11:25:33] Initializing Product class for user 4
+[2025-08-02 11:25:33] Initializing Product class\n[2025-08-02 11:25:33] No PDO provided, requiring database.php\n[2025-08-02 11:25:33] Database connection successful\n[2025-08-02 11:25:33] Fetching products for user ID: 4
+[2025-08-02 11:25:33] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 11:25:33] Number of products found: 0
+[2025-08-02 11:25:33] Successfully retrieved 0 products for user 4
+[2025-08-02 11:25:33] No products found for user 4
+[2025-08-02 11:25:35] Attempting database connection...
+[2025-08-02 11:25:35] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:35] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:35] Database connection test successful
+[2025-08-02 11:25:35] Database connection established successfully
+[2025-08-02 11:25:44] Attempting database connection...
+[2025-08-02 11:25:44] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:44] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:44] Database connection test successful
+[2025-08-02 11:25:44] Database connection established successfully
+[2025-08-02 11:25:44] [INFO] Index - Session status: 2
+[2025-08-02 11:25:44] [INFO] Index - Session ID: dcihrcklle78n5a60v73cd4rif
+[2025-08-02 11:25:44] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754126720
+    [csrf_token] => 7f9b6edbd28075df80ccf0743adb92a211380b81d6ea9659dae96e2186b91851
+    [user_id] => 4
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12345@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:25:46] Attempting database connection...
+[2025-08-02 11:25:46] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:46] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:46] Database connection test successful
+[2025-08-02 11:25:46] Database connection established successfully
+[2025-08-02 11:25:46] Initializing Product class\n[2025-08-02 11:25:46] Database connection successful\n[2025-08-02 11:25:46] Initializing Product class\n[2025-08-02 11:25:46] Database connection successful\n[2025-08-02 11:25:51] Attempting database connection...
+[2025-08-02 11:25:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:25:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:25:51] Database connection test successful
+[2025-08-02 11:25:51] Database connection established successfully
+[2025-08-02 11:33:43] Attempting database connection...
+[2025-08-02 11:33:43] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:33:43] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:33:43] Database connection test successful
+[2025-08-02 11:33:43] Database connection established successfully
+[2025-08-02 11:33:43] [INFO] Index - Session status: 2
+[2025-08-02 11:33:43] [INFO] Index - Session ID: b6gkf0afdl5eham1j2hrcshae1
+[2025-08-02 11:33:43] [INFO] Index - Session data: Array
+(
+    [last_regeneration] => 1754127223
+    [csrf_token] => 7f9b6edbd28075df80ccf0743adb92a211380b81d6ea9659dae96e2186b91851
+    [user_id] => 4
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12345@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 11:33:47] Attempting database connection...
+[2025-08-02 11:33:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:33:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:33:47] Database connection test successful
+[2025-08-02 11:33:47] Database connection established successfully
+[2025-08-02 11:33:50] Attempting database connection...
+[2025-08-02 11:33:50] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:33:50] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:33:50] Database connection test successful
+[2025-08-02 11:33:50] Database connection established successfully
+[2025-08-02 09:39:54] Attempting database connection...
+[2025-08-02 09:39:54] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:39:54] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:39:54] Database connection test successful
+[2025-08-02 09:39:54] Database connection established successfully
+[2025-08-02 09:39:54] Initializing Product class\n[2025-08-02 09:39:54] Database connection successful\n[2025-08-02 09:39:54] Initializing Product class\n[2025-08-02 09:39:54] Database connection successful\n[2025-08-02 09:44:33] Attempting database connection...
+[2025-08-02 09:44:33] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:44:33] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:44:33] Database connection test successful
+[2025-08-02 09:44:33] Database connection established successfully
+[2025-08-02 09:44:33] Initializing Product class\n[2025-08-02 09:44:33] Database connection successful\n[2025-08-02 09:44:33] Initializing Product class\n[2025-08-02 09:44:33] Database connection successful\n[2025-08-02 09:44:59] Attempting database connection...
+[2025-08-02 09:44:59] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:44:59] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:44:59] Database connection test successful
+[2025-08-02 09:44:59] Database connection established successfully
+[2025-08-02 09:44:59] Initializing Product class\n[2025-08-02 09:44:59] Database connection successful\n[2025-08-02 09:44:59] Initializing Product class\n[2025-08-02 09:44:59] Database connection successful\n[2025-08-02 09:45:09] Attempting database connection...
+[2025-08-02 09:45:09] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:45:09] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:45:09] Database connection test successful
+[2025-08-02 09:45:09] Database connection established successfully
+[2025-08-02 09:45:09] Initializing Product class\n[2025-08-02 09:45:09] Database connection successful\n[2025-08-02 09:45:09] Initializing Product class\n[2025-08-02 09:45:09] Database connection successful\n[2025-08-02 09:45:15] Attempting database connection...
+[2025-08-02 09:45:15] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:45:15] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:45:15] Database connection test successful
+[2025-08-02 09:45:15] Database connection established successfully
+[2025-08-02 09:45:15] Initializing Product class\n[2025-08-02 09:45:15] Database connection successful\n[2025-08-02 09:45:15] Initializing Product class\n[2025-08-02 09:45:15] Database connection successful\n[2025-08-02 09:45:40] Attempting database connection...
+[2025-08-02 09:45:40] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:45:40] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:45:40] Database connection test successful
+[2025-08-02 09:45:40] Database connection established successfully
+[2025-08-02 09:46:08] Attempting database connection...
+[2025-08-02 09:46:08] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:46:08] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:46:08] Database connection test successful
+[2025-08-02 09:46:08] Database connection established successfully
+[2025-08-02 09:46:18] Attempting database connection...
+[2025-08-02 09:46:18] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:46:18] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:46:18] Database connection test successful
+[2025-08-02 09:46:18] Database connection established successfully
+[2025-08-02 09:46:18] Initializing Product class\n[2025-08-02 09:46:18] Database connection successful\n[2025-08-02 09:46:18] Initializing Product class\n[2025-08-02 09:46:18] Database connection successful\n[2025-08-02 09:47:01] Attempting database connection...
+[2025-08-02 09:47:01] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 09:47:01] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 09:47:01] Database connection test successful
+[2025-08-02 09:47:01] Database connection established successfully
+[2025-08-02 09:47:01] Initializing Product class\n[2025-08-02 09:47:01] Database connection successful\n[2025-08-02 09:47:01] Initializing Product class\n[2025-08-02 09:47:01] Database connection successful\n[2025-08-02 10:37:23] Attempting database connection...
+[2025-08-02 10:37:23] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:37:23] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:37:23] Database connection test successful
+[2025-08-02 10:37:23] Database connection established successfully
+[2025-08-02 10:37:26] Attempting database connection...
+[2025-08-02 10:37:26] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:37:26] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:37:26] Database connection test successful
+[2025-08-02 10:37:26] Database connection established successfully
+[2025-08-02 10:37:34] Attempting database connection...
+[2025-08-02 10:37:34] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:37:34] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:37:34] Database connection test successful
+[2025-08-02 10:37:34] Database connection established successfully
+[2025-08-02 10:37:34] Initializing Product class\n[2025-08-02 10:37:34] Database connection successful\n[2025-08-02 10:37:34] Initializing Product class\n[2025-08-02 10:37:34] Database connection successful\n[2025-08-02 10:37:37] Attempting database connection...
+[2025-08-02 10:37:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:37:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:37:37] Database connection test successful
+[2025-08-02 10:37:37] Database connection established successfully
+[2025-08-02 10:37:37] Initializing Product class\n[2025-08-02 10:37:37] Database connection successful\n[2025-08-02 10:37:37] Initializing Product class\n[2025-08-02 10:37:37] Database connection successful\n[2025-08-02 10:37:48] Attempting database connection...
+[2025-08-02 10:37:48] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:37:48] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:37:48] Database connection test successful
+[2025-08-02 10:37:48] Database connection established successfully
+[2025-08-02 10:37:48] Initializing Product class\n[2025-08-02 10:37:48] Database connection successful\n[2025-08-02 10:37:48] Initializing Product class\n[2025-08-02 10:37:48] Database connection successful\n[2025-08-02 10:38:28] Attempting database connection...
+[2025-08-02 10:38:28] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:38:28] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:38:28] Database connection test successful
+[2025-08-02 10:38:28] Database connection established successfully
+[2025-08-02 10:38:45] Attempting database connection...
+[2025-08-02 10:38:45] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:38:45] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:38:45] Database connection test successful
+[2025-08-02 10:38:45] Database connection established successfully
+[2025-08-02 10:38:57] Attempting database connection...
+[2025-08-02 10:38:57] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:38:57] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:38:57] Database connection test successful
+[2025-08-02 10:38:57] Database connection established successfully
+[2025-08-02 10:38:57] Initializing Product class\n[2025-08-02 10:38:57] Database connection successful\n[2025-08-02 10:38:57] Initializing Product class\n[2025-08-02 10:38:57] Database connection successful\n[2025-08-02 10:39:43] Attempting database connection...
+[2025-08-02 10:39:43] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:39:43] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:39:43] Database connection test successful
+[2025-08-02 10:39:43] Database connection established successfully
+[2025-08-02 10:39:43] Initializing Product class\n[2025-08-02 10:39:43] Database connection successful\n[2025-08-02 10:39:43] Initializing Product class\n[2025-08-02 10:39:43] Database connection successful\n[2025-08-02 10:39:47] Attempting database connection...
+[2025-08-02 10:39:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:39:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:39:47] Database connection test successful
+[2025-08-02 10:39:47] Database connection established successfully
+[2025-08-02 10:39:47] Initializing Product class\n[2025-08-02 10:39:47] Database connection successful\n[2025-08-02 10:39:47] Initializing Product class\n[2025-08-02 10:39:47] Database connection successful\n[2025-08-02 10:47:44] Attempting database connection...
+[2025-08-02 10:47:44] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:47:44] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:47:44] Database connection test successful
+[2025-08-02 10:47:44] Database connection established successfully
+[2025-08-02 10:47:44] Initializing Product class\n[2025-08-02 10:47:44] Database connection successful\n[2025-08-02 10:47:44] Initializing Product class\n[2025-08-02 10:47:44] Database connection successful\n[2025-08-02 10:51:11] Attempting database connection...
+[2025-08-02 10:51:11] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:51:11] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:51:11] Database connection test successful
+[2025-08-02 10:51:11] Database connection established successfully
+[2025-08-02 10:51:11] Initializing Product class\n[2025-08-02 10:51:11] Database connection successful\n[2025-08-02 10:51:11] Initializing Product class\n[2025-08-02 10:51:11] Database connection successful\n[2025-08-02 10:51:15] Attempting database connection...
+[2025-08-02 10:51:15] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 10:51:15] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 10:51:15] Database connection test successful
+[2025-08-02 10:51:15] Database connection established successfully
+[2025-08-02 10:51:15] Initializing Product class\n[2025-08-02 10:51:15] Database connection successful\n[2025-08-02 10:51:15] Initializing Product class\n[2025-08-02 10:51:15] Database connection successful\n[2025-08-02 11:00:05] Attempting database connection...
+[2025-08-02 11:00:05] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:00:05] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:00:05] Database connection test successful
+[2025-08-02 11:00:05] Database connection established successfully
+[2025-08-02 11:00:05] Initializing Product class\n[2025-08-02 11:00:05] Database connection successful\n[2025-08-02 11:00:05] Initializing Product class\n[2025-08-02 11:00:05] Database connection successful\n[2025-08-02 11:03:47] Attempting database connection...
+[2025-08-02 11:03:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:03:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:03:47] Database connection test successful
+[2025-08-02 11:03:47] Database connection established successfully
+[2025-08-02 11:03:47] Initializing Product class\n[2025-08-02 11:03:47] Database connection successful\n[2025-08-02 11:03:47] Initializing Product class\n[2025-08-02 11:03:47] Database connection successful\n[2025-08-02 11:03:52] Attempting database connection...
+[2025-08-02 11:03:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:03:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:03:52] Database connection test successful
+[2025-08-02 11:03:52] Database connection established successfully
+[2025-08-02 11:03:52] Initializing Product class\n[2025-08-02 11:03:52] Database connection successful\n[2025-08-02 11:03:52] Initializing Product class\n[2025-08-02 11:03:52] Database connection successful\n[2025-08-02 11:04:24] Attempting database connection...
+[2025-08-02 11:04:24] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:04:24] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:04:24] Database connection test successful
+[2025-08-02 11:04:24] Database connection established successfully
+[2025-08-02 11:04:24] Initializing Product class\n[2025-08-02 11:04:24] Database connection successful\n[2025-08-02 11:04:24] Initializing Product class\n[2025-08-02 11:04:24] Database connection successful\n[2025-08-02 11:04:29] Attempting database connection...
+[2025-08-02 11:04:29] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:04:29] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:04:29] Database connection test successful
+[2025-08-02 11:04:29] Database connection established successfully
+[2025-08-02 11:04:29] Initializing Product class\n[2025-08-02 11:04:29] Database connection successful\n[2025-08-02 11:04:29] Initializing Product class\n[2025-08-02 11:04:29] Database connection successful\n[2025-08-02 11:09:46] Attempting database connection...
+[2025-08-02 11:09:46] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:09:46] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:09:46] Database connection test successful
+[2025-08-02 11:09:46] Database connection established successfully
+[2025-08-02 11:09:46] Initializing Product class\n[2025-08-02 11:09:46] Database connection successful\n[2025-08-02 11:09:46] Initializing Product class\n[2025-08-02 11:09:46] Database connection successful\n[2025-08-02 11:09:48] Attempting database connection...
+[2025-08-02 11:09:48] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:09:48] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:09:48] Database connection test successful
+[2025-08-02 11:09:48] Database connection established successfully
+[2025-08-02 11:09:48] Initializing Product class\n[2025-08-02 11:09:48] Database connection successful\n[2025-08-02 11:09:55] Attempting database connection...
+[2025-08-02 11:09:55] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:09:55] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:09:55] Database connection test successful
+[2025-08-02 11:09:55] Database connection established successfully
+[2025-08-02 11:09:55] Initializing Product class\n[2025-08-02 11:09:55] Database connection successful\n[2025-08-02 11:10:33] Attempting database connection...
+[2025-08-02 11:10:33] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:10:33] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:10:33] Database connection test successful
+[2025-08-02 11:10:33] Database connection established successfully
+[2025-08-02 11:10:33] Initializing Product class\n[2025-08-02 11:10:33] Database connection successful\n[2025-08-02 11:10:33] Initializing Product class\n[2025-08-02 11:10:33] Database connection successful\n[2025-08-02 11:10:37] Attempting database connection...
+[2025-08-02 11:10:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:10:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:10:37] Database connection test successful
+[2025-08-02 11:10:37] Database connection established successfully
+[2025-08-02 11:10:37] Initializing Product class\n[2025-08-02 11:10:37] Database connection successful\n[2025-08-02 11:10:37] Initializing Product class\n[2025-08-02 11:10:37] Database connection successful\n[2025-08-02 11:15:55] Attempting database connection...
+[2025-08-02 11:15:55] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:15:55] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:15:55] Database connection test successful
+[2025-08-02 11:15:55] Database connection established successfully
+[2025-08-02 11:15:55] Initializing Product class\n[2025-08-02 11:15:55] Database connection successful\n[2025-08-02 11:15:55] Session status: 2
+[2025-08-02 11:15:55] Session ID: 33112a318a761c135cf4642149146926
+[2025-08-02 11:15:55] Session data: Array
+(
+)
+
+[2025-08-02 11:15:55] User not logged in, redirecting to login page\n[2025-08-02 11:15:58] Attempting database connection...
+[2025-08-02 11:15:58] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:15:58] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:15:58] Database connection test successful
+[2025-08-02 11:15:58] Database connection established successfully
+[2025-08-02 11:15:58] Initializing Product class\n[2025-08-02 11:15:58] Database connection successful\n[2025-08-02 11:15:58] Session status: 2
+[2025-08-02 11:15:58] Session ID: 9af7a7db1b4662cfe8890ea9a2e6bf61
+[2025-08-02 11:15:58] Session data: Array
+(
+)
+
+[2025-08-02 11:15:58] User not logged in, redirecting to login page\n[2025-08-02 11:16:44] Attempting database connection...
+[2025-08-02 11:16:44] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:16:44] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:16:44] Database connection test successful
+[2025-08-02 11:16:44] Database connection established successfully
+[2025-08-02 11:16:53] Attempting database connection...
+[2025-08-02 11:16:53] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:16:53] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:16:53] Database connection test successful
+[2025-08-02 11:16:53] Database connection established successfully
+[2025-08-02 11:16:53] Initializing Product class\n[2025-08-02 11:16:53] Database connection successful\n[2025-08-02 11:16:53] Initializing Product class\n[2025-08-02 11:16:53] Database connection successful\n[2025-08-02 11:16:56] Attempting database connection...
+[2025-08-02 11:16:56] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:16:56] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:16:56] Database connection test successful
+[2025-08-02 11:16:56] Database connection established successfully
+[2025-08-02 11:16:56] Initializing Product class\n[2025-08-02 11:16:56] Database connection successful\n[2025-08-02 11:16:56] Session status: 2
+[2025-08-02 11:16:56] Session ID: c617f78842deed1fe5839d3143588132
+[2025-08-02 11:16:56] Session data: Array
+(
+)
+
+[2025-08-02 11:16:56] User not logged in, redirecting to login page\n[2025-08-02 11:17:01] Attempting database connection...
+[2025-08-02 11:17:01] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 11:17:01] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 11:17:01] Database connection test successful
+[2025-08-02 11:17:01] Database connection established successfully
+[2025-08-02 11:17:01] Initializing Product class\n[2025-08-02 11:17:01] Database connection successful\n[2025-08-02 11:17:01] Session status: 2
+[2025-08-02 11:17:01] Session ID: 34fdec060e4baf592a8e4af7573c5389
+[2025-08-02 11:17:01] Session data: Array
+(
+)
+
+[2025-08-02 11:17:01] User not logged in, redirecting to login page\n[2025-08-02 12:07:53] Attempting database connection...
+[2025-08-02 12:07:53] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:07:53] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:07:53] Database connection test successful
+[2025-08-02 12:07:53] Database connection established successfully
+[2025-08-02 12:07:53] Initializing Product class\n[2025-08-02 12:07:53] Database connection successful\n[2025-08-02 12:07:53] Initializing Product class\n[2025-08-02 12:07:53] Database connection successful\n[2025-08-02 12:07:54] Attempting database connection...
+[2025-08-02 12:07:54] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:07:54] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:07:54] Database connection test successful
+[2025-08-02 12:07:54] Database connection established successfully
+[2025-08-02 12:07:54] Initializing Product class\n[2025-08-02 12:07:54] Database connection successful\n[2025-08-02 12:07:54] Initializing Product class\n[2025-08-02 12:07:54] Database connection successful\n[2025-08-02 12:08:00] Attempting database connection...
+[2025-08-02 12:08:00] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:08:00] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:08:00] Database connection test successful
+[2025-08-02 12:08:00] Database connection established successfully
+[2025-08-02 12:08:00] Initializing Product class\n[2025-08-02 12:08:00] Database connection successful\n[2025-08-02 12:08:00] Initializing Product class\n[2025-08-02 12:08:00] Database connection successful\n[2025-08-02 12:16:14] Attempting database connection...
+[2025-08-02 12:16:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:16:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:16:14] Database connection test successful
+[2025-08-02 12:16:14] Database connection established successfully
+[2025-08-02 12:16:14] Attempting database connection...
+[2025-08-02 12:16:14] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:16:14] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:16:14] Database connection test successful
+[2025-08-02 12:16:14] Database connection established successfully
+[2025-08-02 12:16:14] Initializing Product class\n[2025-08-02 12:16:14] Database connection successful\n[2025-08-02 12:16:14] Initializing Product class\n[2025-08-02 12:16:14] Database connection successful\n[2025-08-02 12:22:27] Attempting database connection...
+[2025-08-02 12:22:27] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:27] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:27] Database connection test successful
+[2025-08-02 12:22:27] Database connection established successfully
+[2025-08-02 12:22:27] Attempting database connection...
+[2025-08-02 12:22:27] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:27] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:27] Database connection test successful
+[2025-08-02 12:22:27] Database connection established successfully
+[2025-08-02 12:22:27] Initializing Product class\n[2025-08-02 12:22:27] Database connection successful\n[2025-08-02 12:22:27] Initializing Product class\n[2025-08-02 12:22:27] Database connection successful\n[2025-08-02 12:22:44] Attempting database connection...
+[2025-08-02 12:22:44] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:44] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:44] Database connection test successful
+[2025-08-02 12:22:44] Database connection established successfully
+[2025-08-02 12:22:44] Attempting database connection...
+[2025-08-02 12:22:44] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:44] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:44] Database connection test successful
+[2025-08-02 12:22:44] Database connection established successfully
+[2025-08-02 12:22:44] Initializing Product class\n[2025-08-02 12:22:44] Database connection successful\n[2025-08-02 12:22:44] Initializing Product class\n[2025-08-02 12:22:44] Database connection successful\n[2025-08-02 12:22:48] Attempting database connection...
+[2025-08-02 12:22:48] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:48] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:48] Database connection test successful
+[2025-08-02 12:22:48] Database connection established successfully
+[2025-08-02 12:22:48] Initializing Product class\n[2025-08-02 12:22:48] Database connection successful\n[2025-08-02 12:22:48] Initializing Product class\n[2025-08-02 12:22:48] Database connection successful\n[2025-08-02 12:22:48] Attempting database connection...
+[2025-08-02 12:22:48] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:48] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:48] Database connection test successful
+[2025-08-02 12:22:48] Database connection established successfully
+[2025-08-02 12:22:48] Initializing Product class\n[2025-08-02 12:22:48] Database connection successful\n[2025-08-02 12:22:48] Initializing Product class\n[2025-08-02 12:22:48] Database connection successful\n[2025-08-02 12:22:55] Attempting database connection...
+[2025-08-02 12:22:55] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:55] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:55] Database connection test successful
+[2025-08-02 12:22:55] Database connection established successfully
+[2025-08-02 12:22:55] Initializing Product class\n[2025-08-02 12:22:55] Database connection successful\n[2025-08-02 12:22:55] Initializing Product class\n[2025-08-02 12:22:55] Database connection successful\n[2025-08-02 12:22:55] Attempting database connection...
+[2025-08-02 12:22:55] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:22:55] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:22:55] Database connection test successful
+[2025-08-02 12:22:55] Database connection established successfully
+[2025-08-02 12:22:55] Initializing Product class\n[2025-08-02 12:22:55] Database connection successful\n[2025-08-02 12:22:55] Initializing Product class\n[2025-08-02 12:22:55] Database connection successful\n[2025-08-02 12:23:10] Attempting database connection...
+[2025-08-02 12:23:10] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:23:10] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:23:10] Database connection test successful
+[2025-08-02 12:23:10] Database connection established successfully
+[2025-08-02 12:23:10] Initializing Product class\n[2025-08-02 12:23:10] Database connection successful\n[2025-08-02 12:23:10] Initializing Product class\n[2025-08-02 12:23:10] Database connection successful\n[2025-08-02 12:25:10] Attempting database connection...
+[2025-08-02 12:25:10] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:25:10] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:25:10] Database connection test successful
+[2025-08-02 12:25:10] Database connection established successfully
+[2025-08-02 12:25:10] Attempting database connection...
+[2025-08-02 12:25:10] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:25:10] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:25:10] Database connection test successful
+[2025-08-02 12:25:10] Database connection established successfully
+[2025-08-02 12:25:10] Initializing Product class\n[2025-08-02 12:25:10] Database connection successful\n[2025-08-02 12:25:10] Initializing Product class\n[2025-08-02 12:25:10] Database connection successful\n[2025-08-02 12:25:36] Attempting database connection...
+[2025-08-02 12:25:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:25:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:25:36] Database connection test successful
+[2025-08-02 12:25:36] Database connection established successfully
+[2025-08-02 12:25:36] Initializing Product class\n[2025-08-02 12:25:36] Database connection successful\n[2025-08-02 12:25:36] Initializing Product class\n[2025-08-02 12:25:36] Database connection successful\n[2025-08-02 12:25:36] Attempting database connection...
+[2025-08-02 12:25:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:25:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:25:36] Database connection test successful
+[2025-08-02 12:25:36] Database connection established successfully
+[2025-08-02 12:25:36] Initializing Product class\n[2025-08-02 12:25:36] Database connection successful\n[2025-08-02 12:25:36] Initializing Product class\n[2025-08-02 12:25:36] Database connection successful\n[2025-08-02 12:25:42] Attempting database connection...
+[2025-08-02 12:25:42] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:25:42] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:25:42] Database connection test successful
+[2025-08-02 12:25:42] Database connection established successfully
+[2025-08-02 12:25:42] Initializing Product class\n[2025-08-02 12:25:42] Database connection successful\n[2025-08-02 12:25:42] Initializing Product class\n[2025-08-02 12:25:42] Database connection successful\n[2025-08-02 12:25:42] Attempting database connection...
+[2025-08-02 12:25:42] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:25:42] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:25:42] Database connection test successful
+[2025-08-02 12:25:42] Database connection established successfully
+[2025-08-02 12:25:42] Initializing Product class\n[2025-08-02 12:25:42] Database connection successful\n[2025-08-02 12:25:42] Initializing Product class\n[2025-08-02 12:25:42] Database connection successful\n[2025-08-02 12:33:52] Attempting database connection...
+[2025-08-02 12:33:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:33:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:33:52] Database connection test successful
+[2025-08-02 12:33:52] Database connection established successfully
+[2025-08-02 12:33:52] Attempting database connection...
+[2025-08-02 12:33:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:33:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:33:52] Database connection test successful
+[2025-08-02 12:33:52] Database connection established successfully
+[2025-08-02 12:33:52] Initializing Product class\n[2025-08-02 12:33:52] Database connection successful\n[2025-08-02 12:33:52] Initializing Product class\n[2025-08-02 12:33:52] Database connection successful\n[2025-08-02 12:39:48] Attempting database connection...
+[2025-08-02 12:39:48] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:39:48] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:39:48] Database connection test successful
+[2025-08-02 12:39:48] Database connection established successfully
+[2025-08-02 12:39:48] Attempting database connection...
+[2025-08-02 12:39:48] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:39:48] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:39:48] Database connection test successful
+[2025-08-02 12:39:48] Database connection established successfully
+[2025-08-02 12:39:48] Initializing Product class\n[2025-08-02 12:39:48] Database connection successful\n[2025-08-02 12:39:48] Initializing Product class\n[2025-08-02 12:39:48] Database connection successful\n[2025-08-02 12:39:52] Attempting database connection...
+[2025-08-02 12:39:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:39:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:39:52] Database connection test successful
+[2025-08-02 12:39:52] Database connection established successfully
+[2025-08-02 12:39:52] Initializing Product class\n[2025-08-02 12:39:52] Database connection successful\n[2025-08-02 12:39:52] Initializing Product class\n[2025-08-02 12:39:52] Database connection successful\n[2025-08-02 12:39:52] Attempting database connection...
+[2025-08-02 12:39:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:39:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:39:52] Database connection test successful
+[2025-08-02 12:39:52] Database connection established successfully
+[2025-08-02 12:39:52] Initializing Product class\n[2025-08-02 12:39:52] Database connection successful\n[2025-08-02 12:39:52] Initializing Product class\n[2025-08-02 12:39:52] Database connection successful\n[2025-08-02 12:39:59] Attempting database connection...
+[2025-08-02 12:39:59] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:39:59] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:39:59] Database connection test successful
+[2025-08-02 12:39:59] Database connection established successfully
+[2025-08-02 12:39:59] Initializing Product class\n[2025-08-02 12:39:59] Database connection successful\n[2025-08-02 12:39:59] Initializing Product class\n[2025-08-02 12:39:59] Database connection successful\n[2025-08-02 12:39:59] Attempting database connection...
+[2025-08-02 12:39:59] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:39:59] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:39:59] Database connection test successful
+[2025-08-02 12:39:59] Database connection established successfully
+[2025-08-02 12:39:59] Initializing Product class\n[2025-08-02 12:39:59] Database connection successful\n[2025-08-02 12:39:59] Initializing Product class\n[2025-08-02 12:39:59] Database connection successful\n[2025-08-02 12:40:01] Attempting database connection...
+[2025-08-02 12:40:01] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:40:01] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:40:01] Database connection test successful
+[2025-08-02 12:40:01] Database connection established successfully
+[2025-08-02 12:40:01] Attempting database connection...
+[2025-08-02 12:40:01] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:40:01] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:40:01] Database connection test successful
+[2025-08-02 12:40:01] Database connection established successfully
+[2025-08-02 12:40:01] Initializing Product class\n[2025-08-02 12:40:01] Database connection successful\n[2025-08-02 12:40:01] Initializing Product class\n[2025-08-02 12:40:01] Database connection successful\n[2025-08-02 12:40:02] Attempting database connection...
+[2025-08-02 12:40:02] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:40:02] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:40:02] Database connection test successful
+[2025-08-02 12:40:02] Database connection established successfully
+[2025-08-02 12:40:02] Initializing Product class\n[2025-08-02 12:40:02] Database connection successful\n[2025-08-02 12:40:02] Initializing Product class\n[2025-08-02 12:40:02] Database connection successful\n[2025-08-02 12:40:02] Attempting database connection...
+[2025-08-02 12:40:02] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:40:02] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:40:02] Database connection test successful
+[2025-08-02 12:40:02] Database connection established successfully
+[2025-08-02 12:40:02] Initializing Product class\n[2025-08-02 12:40:02] Database connection successful\n[2025-08-02 12:40:02] Initializing Product class\n[2025-08-02 12:40:02] Database connection successful\n[2025-08-02 12:40:08] Attempting database connection...
+[2025-08-02 12:40:08] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:40:08] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:40:08] Database connection test successful
+[2025-08-02 12:40:08] Database connection established successfully
+[2025-08-02 12:40:08] Initializing Product class\n[2025-08-02 12:40:08] Database connection successful\n[2025-08-02 12:40:08] Initializing Product class\n[2025-08-02 12:40:08] Database connection successful\n[2025-08-02 12:40:13] Attempting database connection...
+[2025-08-02 12:40:13] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:40:13] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:40:13] Database connection test successful
+[2025-08-02 12:40:13] Database connection established successfully
+[2025-08-02 12:40:13] Initializing Product class\n[2025-08-02 12:40:13] Database connection successful\n[2025-08-02 12:40:13] Initializing Product class\n[2025-08-02 12:40:13] Database connection successful\n[2025-08-02 12:41:42] Attempting database connection...
+[2025-08-02 12:41:42] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:41:42] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:41:42] Database connection test successful
+[2025-08-02 12:41:42] Database connection established successfully
+[2025-08-02 12:41:42] Attempting database connection...
+[2025-08-02 12:41:42] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:41:42] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:41:42] Database connection test successful
+[2025-08-02 12:41:42] Database connection established successfully
+[2025-08-02 12:41:42] Initializing Product class\n[2025-08-02 12:41:42] Database connection successful\n[2025-08-02 12:41:42] Initializing Product class\n[2025-08-02 12:41:42] Database connection successful\n[2025-08-02 12:41:51] Attempting database connection...
+[2025-08-02 12:41:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:41:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:41:51] Database connection test successful
+[2025-08-02 12:41:51] Database connection established successfully
+[2025-08-02 12:41:51] Attempting database connection...
+[2025-08-02 12:41:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:41:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:41:51] Database connection test successful
+[2025-08-02 12:41:51] Database connection established successfully
+[2025-08-02 12:41:51] Initializing Product class\n[2025-08-02 12:41:51] Database connection successful\n[2025-08-02 12:41:51] Initializing Product class\n[2025-08-02 12:41:51] Database connection successful\n[2025-08-02 12:41:53] Attempting database connection...
+[2025-08-02 12:41:53] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:41:53] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:41:53] Database connection test successful
+[2025-08-02 12:41:53] Database connection established successfully
+[2025-08-02 12:41:53] Initializing Product class\n[2025-08-02 12:41:53] Database connection successful\n[2025-08-02 12:41:53] Initializing Product class\n[2025-08-02 12:41:53] Database connection successful\n[2025-08-02 12:41:53] Attempting database connection...
+[2025-08-02 12:41:53] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 12:41:53] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 12:41:53] Database connection test successful
+[2025-08-02 12:41:53] Database connection established successfully
+[2025-08-02 12:41:53] Initializing Product class\n[2025-08-02 12:41:53] Database connection successful\n[2025-08-02 12:41:53] Initializing Product class\n[2025-08-02 12:41:53] Database connection successful\n[2025-08-02 14:43:32] Attempting database connection...
+[2025-08-02 14:43:32] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:32] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:32] Database connection test successful
+[2025-08-02 14:43:32] Database connection established successfully
+[2025-08-02 14:43:32] Initializing Product class\n[2025-08-02 14:43:32] Database connection successful\n[2025-08-02 14:43:32] Initializing Product class\n[2025-08-02 14:43:32] Database connection successful\n[2025-08-02 14:43:32] Attempting database connection...
+[2025-08-02 14:43:32] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:32] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:32] Database connection test successful
+[2025-08-02 14:43:32] Database connection established successfully
+[2025-08-02 14:43:32] Initializing Product class\n[2025-08-02 14:43:32] Database connection successful\n[2025-08-02 14:43:32] Initializing Product class\n[2025-08-02 14:43:32] Database connection successful\n[2025-08-02 14:43:33] Attempting database connection...
+[2025-08-02 14:43:33] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:33] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:33] Database connection test successful
+[2025-08-02 14:43:33] Database connection established successfully
+[2025-08-02 14:43:33] Initializing Product class\n[2025-08-02 14:43:33] Database connection successful\n[2025-08-02 14:43:33] Initializing Product class\n[2025-08-02 14:43:33] Database connection successful\n[2025-08-02 14:43:33] Attempting database connection...
+[2025-08-02 14:43:33] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:33] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:33] Database connection test successful
+[2025-08-02 14:43:33] Database connection established successfully
+[2025-08-02 14:43:34] Attempting database connection...
+[2025-08-02 14:43:34] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:34] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:34] Database connection test successful
+[2025-08-02 14:43:34] Database connection established successfully
+[2025-08-02 14:43:34] Initializing Product class\n[2025-08-02 14:43:34] Database connection successful\n[2025-08-02 14:43:34] Initializing Product class\n[2025-08-02 14:43:34] Database connection successful\n[2025-08-02 14:43:34] Attempting database connection...
+[2025-08-02 14:43:34] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:34] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:34] Database connection test successful
+[2025-08-02 14:43:34] Database connection established successfully
+[2025-08-02 14:43:34] Initializing Product class\n[2025-08-02 14:43:34] Database connection successful\n[2025-08-02 14:43:34] Initializing Product class\n[2025-08-02 14:43:34] Database connection successful\n[2025-08-02 14:43:35] Attempting database connection...
+[2025-08-02 14:43:35] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:35] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:35] Database connection test successful
+[2025-08-02 14:43:35] Database connection established successfully
+[2025-08-02 14:43:35] Initializing Product class\n[2025-08-02 14:43:35] Database connection successful\n[2025-08-02 14:43:35] Initializing Product class\n[2025-08-02 14:43:35] Database connection successful\n[2025-08-02 14:43:35] Attempting database connection...
+[2025-08-02 14:43:35] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:35] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:35] Database connection test successful
+[2025-08-02 14:43:35] Database connection established successfully
+[2025-08-02 14:43:36] Attempting database connection...
+[2025-08-02 14:43:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:36] Database connection test successful
+[2025-08-02 14:43:36] Database connection established successfully
+[2025-08-02 14:43:36] Initializing Product class\n[2025-08-02 14:43:36] Database connection successful\n[2025-08-02 14:43:36] Initializing Product class\n[2025-08-02 14:43:36] Database connection successful\n[2025-08-02 14:43:36] Attempting database connection...
+[2025-08-02 14:43:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:36] Database connection test successful
+[2025-08-02 14:43:36] Database connection established successfully
+[2025-08-02 14:43:36] Initializing Product class\n[2025-08-02 14:43:36] Database connection successful\n[2025-08-02 14:43:36] Initializing Product class\n[2025-08-02 14:43:36] Database connection successful\n[2025-08-02 14:43:36] Attempting database connection...
+[2025-08-02 14:43:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:36] Database connection test successful
+[2025-08-02 14:43:36] Database connection established successfully
+[2025-08-02 14:43:36] Initializing Product class\n[2025-08-02 14:43:36] Database connection successful\n[2025-08-02 14:43:36] Initializing Product class\n[2025-08-02 14:43:36] Database connection successful\n[2025-08-02 14:43:37] Attempting database connection...
+[2025-08-02 14:43:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:37] Database connection test successful
+[2025-08-02 14:43:37] Database connection established successfully
+[2025-08-02 14:43:37] Initializing Product class\n[2025-08-02 14:43:37] Database connection successful\n[2025-08-02 14:43:37] Initializing Product class\n[2025-08-02 14:43:37] Database connection successful\n[2025-08-02 14:43:37] Attempting database connection...
+[2025-08-02 14:43:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:37] Database connection test successful
+[2025-08-02 14:43:37] Database connection established successfully
+[2025-08-02 14:43:37] Initializing Product class\n[2025-08-02 14:43:37] Database connection successful\n[2025-08-02 14:43:37] Session status: 2
+[2025-08-02 14:43:37] Session ID: g44pbui4ei72j5c3pargnjav26
+[2025-08-02 14:43:37] Session data: Array
+(
+    [last_regeneration] => 1754138612
+    [csrf_token] => 382298d6c5da7d04b1f5bc723374d870d33dcfc205384f005e94efc4b8e224e2
+    [user_id] => 3
+    [user_name] => Rakesh
+    [user_email] => eshfgs12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 14:43:37] User ID: 3
+[2025-08-02 14:43:37] Initializing Product class for user 3
+[2025-08-02 14:43:37] Initializing Product class\n[2025-08-02 14:43:37] No PDO provided, requiring database.php\n[2025-08-02 14:43:37] Database connection successful\n[2025-08-02 14:43:37] Fetching products for user ID: 3
+[2025-08-02 14:43:37] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 14:43:37] Number of products found: 0
+[2025-08-02 14:43:37] Successfully retrieved 0 products for user 3
+[2025-08-02 14:43:37] No products found for user 3
+[2025-08-02 14:43:37] Attempting database connection...
+[2025-08-02 14:43:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:37] Database connection test successful
+[2025-08-02 14:43:37] Database connection established successfully
+[2025-08-02 14:43:37] Attempting database connection...
+[2025-08-02 14:43:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:37] Database connection test successful
+[2025-08-02 14:43:37] Database connection established successfully
+[2025-08-02 14:43:37] Initializing Product class\n[2025-08-02 14:43:37] Database connection successful\n[2025-08-02 14:43:37] Initializing Product class\n[2025-08-02 14:43:37] Database connection successful\n[2025-08-02 14:43:38] Attempting database connection...
+[2025-08-02 14:43:38] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:38] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:38] Database connection test successful
+[2025-08-02 14:43:38] Database connection established successfully
+[2025-08-02 14:43:38] Initializing Product class\n[2025-08-02 14:43:38] Database connection successful\n[2025-08-02 14:43:38] Initializing Product class\n[2025-08-02 14:43:38] Database connection successful\n[2025-08-02 14:43:38] Attempting database connection...
+[2025-08-02 14:43:38] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:38] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:38] Database connection test successful
+[2025-08-02 14:43:38] Database connection established successfully
+[2025-08-02 14:43:38] Initializing Product class\n[2025-08-02 14:43:38] Database connection successful\n[2025-08-02 14:43:38] Initializing Product class\n[2025-08-02 14:43:38] Database connection successful\n[2025-08-02 14:43:39] Attempting database connection...
+[2025-08-02 14:43:39] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:39] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:39] Database connection test successful
+[2025-08-02 14:43:39] Database connection established successfully
+[2025-08-02 14:43:39] Initializing Product class\n[2025-08-02 14:43:39] Database connection successful\n[2025-08-02 14:43:39] Initializing Product class\n[2025-08-02 14:43:39] Database connection successful\n[2025-08-02 14:43:39] Attempting database connection...
+[2025-08-02 14:43:39] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:39] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:39] Database connection test successful
+[2025-08-02 14:43:39] Database connection established successfully
+[2025-08-02 14:43:39] Initializing Product class\n[2025-08-02 14:43:39] Database connection successful\n[2025-08-02 14:43:39] Initializing Product class\n[2025-08-02 14:43:39] Database connection successful\n[2025-08-02 14:43:44] Attempting database connection...
+[2025-08-02 14:43:44] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:44] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:44] Database connection test successful
+[2025-08-02 14:43:44] Database connection established successfully
+[2025-08-02 14:43:44] Initializing Product class\n[2025-08-02 14:43:44] Database connection successful\n[2025-08-02 14:43:44] Session status: 2
+[2025-08-02 14:43:44] Session ID: g44pbui4ei72j5c3pargnjav26
+[2025-08-02 14:43:44] Session data: Array
+(
+    [last_regeneration] => 1754138612
+    [csrf_token] => 382298d6c5da7d04b1f5bc723374d870d33dcfc205384f005e94efc4b8e224e2
+    [user_id] => 3
+    [user_name] => Rakesh
+    [user_email] => eshfgs12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 14:43:44] User ID: 3
+[2025-08-02 14:43:44] Initializing Product class for user 3
+[2025-08-02 14:43:44] Initializing Product class\n[2025-08-02 14:43:44] No PDO provided, requiring database.php\n[2025-08-02 14:43:44] Database connection successful\n[2025-08-02 14:43:44] Fetching products for user ID: 3
+[2025-08-02 14:43:44] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 14:43:44] Number of products found: 0
+[2025-08-02 14:43:44] Successfully retrieved 0 products for user 3
+[2025-08-02 14:43:44] No products found for user 3
+[2025-08-02 14:43:45] Attempting database connection...
+[2025-08-02 14:43:45] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:45] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:45] Database connection test successful
+[2025-08-02 14:43:45] Database connection established successfully
+[2025-08-02 14:43:45] Initializing Product class\n[2025-08-02 14:43:45] Database connection successful\n[2025-08-02 14:43:45] Initializing Product class\n[2025-08-02 14:43:45] Database connection successful\n[2025-08-02 14:43:47] Logout - Session ID before logout: g44pbui4ei72j5c3pargnjav26
+[2025-08-02 14:43:47] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754138612
+    [csrf_token] => 382298d6c5da7d04b1f5bc723374d870d33dcfc205384f005e94efc4b8e224e2
+    [user_id] => 3
+    [user_name] => Rakesh
+    [user_email] => eshfgs12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 14:43:47] Logout - Session destroyed\n[2025-08-02 14:43:47] Attempting database connection...
+[2025-08-02 14:43:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:47] Database connection test successful
+[2025-08-02 14:43:47] Database connection established successfully
+[2025-08-02 14:43:47] Initializing Product class\n[2025-08-02 14:43:47] Database connection successful\n[2025-08-02 14:43:47] Initializing Product class\n[2025-08-02 14:43:47] Database connection successful\n[2025-08-02 14:43:54] Attempting database connection...
+[2025-08-02 14:43:54] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:54] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:54] Database connection test successful
+[2025-08-02 14:43:54] Database connection established successfully
+[2025-08-02 14:43:54] Auth class - Session ID: ocr2t21868pg1ah3n2osqnaq73
+[2025-08-02 14:43:54] Login process - Session ID: ocr2t21868pg1ah3n2osqnaq73
+[2025-08-02 14:43:54] Attempting database connection...
+[2025-08-02 14:43:54] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:54] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:54] Database connection test successful
+[2025-08-02 14:43:54] Database connection established successfully
+[2025-08-02 14:43:54] Initializing Product class\n[2025-08-02 14:43:54] Database connection successful\n[2025-08-02 14:43:54] Initializing Product class\n[2025-08-02 14:43:54] Database connection successful\n[2025-08-02 14:43:56] Attempting database connection...
+[2025-08-02 14:43:56] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:43:56] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:43:56] Database connection test successful
+[2025-08-02 14:43:56] Database connection established successfully
+[2025-08-02 14:48:28] Attempting database connection...
+[2025-08-02 14:48:28] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:48:28] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:48:28] Database connection test successful
+[2025-08-02 14:48:28] Database connection established successfully
+[2025-08-02 14:48:29] Attempting database connection...
+[2025-08-02 14:48:29] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:48:29] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:48:29] Database connection test successful
+[2025-08-02 14:48:29] Database connection established successfully
+[2025-08-02 14:48:29] Initializing Product class\n[2025-08-02 14:48:29] Database connection successful\n[2025-08-02 14:48:29] Initializing Product class\n[2025-08-02 14:48:29] Database connection successful\n[2025-08-02 14:48:37] Attempting database connection...
+[2025-08-02 14:48:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:48:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:48:37] Database connection test successful
+[2025-08-02 14:48:37] Database connection established successfully
+[2025-08-02 14:48:37] Auth class - Session ID: b7abc77d9fee1378e9adb5de1d96a06c
+[2025-08-02 14:48:37] Login process - Session ID: b7abc77d9fee1378e9adb5de1d96a06c
+[2025-08-02 14:48:37] Attempting database connection...
+[2025-08-02 14:48:37] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:48:37] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:48:37] Database connection test successful
+[2025-08-02 14:48:37] Database connection established successfully
+[2025-08-02 14:48:37] Initializing Product class\n[2025-08-02 14:48:37] Database connection successful\n[2025-08-02 14:48:37] Initializing Product class\n[2025-08-02 14:48:37] Database connection successful\n[2025-08-02 14:48:42] Attempting database connection...
+[2025-08-02 14:48:42] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:48:42] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:48:42] Database connection test successful
+[2025-08-02 14:48:42] Database connection established successfully
+[2025-08-02 14:48:42] Initializing Product class\n[2025-08-02 14:48:42] Database connection successful\n[2025-08-02 14:48:42] Session status: 2
+[2025-08-02 14:48:42] Session ID: b7abc77d9fee1378e9adb5de1d96a06c
+[2025-08-02 14:48:42] Session data: Array
+(
+    [last_regeneration] => 1754138908
+    [csrf_token] => e76254927913c71bdc678fa2613c4e7b04493c412e43d273dfeef273354ed0b3
+    [user_id] => 3
+    [user_name] => Rakesh
+    [user_email] => eshfgs12@gmail.com
+    [is_admin] => 
+)
+
+[2025-08-02 14:48:42] User ID: 3
+[2025-08-02 14:48:42] Initializing Product class for user 3
+[2025-08-02 14:48:42] Initializing Product class\n[2025-08-02 14:48:42] No PDO provided, requiring database.php\n[2025-08-02 14:48:42] Database connection successful\n[2025-08-02 14:48:42] Fetching products for user ID: 3
+[2025-08-02 14:48:42] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 14:48:42] Number of products found: 1
+[2025-08-02 14:48:42] Successfully retrieved 1 products for user 3
+[2025-08-02 14:48:42] Product IDs: 8
+[2025-08-02 14:48:47] Attempting database connection...
+[2025-08-02 14:48:47] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:48:47] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:48:47] Database connection test successful
+[2025-08-02 14:48:47] Database connection established successfully
+[2025-08-02 14:50:07] Attempting database connection...
+[2025-08-02 14:50:07] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:50:07] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:50:07] Database connection test successful
+[2025-08-02 14:50:07] Database connection established successfully
+[2025-08-02 14:50:10] Attempting database connection...
+[2025-08-02 14:50:10] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:50:10] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:50:10] Database connection test successful
+[2025-08-02 14:50:10] Database connection established successfully
+[2025-08-02 14:50:10] Initializing Product class\n[2025-08-02 14:50:10] Database connection successful\n[2025-08-02 14:50:10] Initializing Product class\n[2025-08-02 14:50:10] Database connection successful\n[2025-08-02 14:50:15] Attempting database connection...
+[2025-08-02 14:50:15] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:50:15] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:50:15] Database connection test successful
+[2025-08-02 14:50:15] Database connection established successfully
+[2025-08-02 14:50:15] Initializing Product class\n[2025-08-02 14:50:15] Database connection successful\n[2025-08-02 14:50:15] Initializing Product class\n[2025-08-02 14:50:15] Database connection successful\n[2025-08-02 14:50:17] Attempting database connection...
+[2025-08-02 14:50:17] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:50:17] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:50:17] Database connection test successful
+[2025-08-02 14:50:17] Database connection established successfully
+[2025-08-02 14:50:17] Attempting database connection...
+[2025-08-02 14:50:17] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 14:50:17] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 14:50:17] Database connection test successful
+[2025-08-02 14:50:17] Database connection established successfully
+[2025-08-02 16:10:34] Attempting database connection...
+[2025-08-02 16:10:34] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:34] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:34] Database connection test successful
+[2025-08-02 16:10:34] Database connection established successfully
+[2025-08-02 16:10:36] Attempting database connection...
+[2025-08-02 16:10:36] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:36] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:36] Database connection test successful
+[2025-08-02 16:10:36] Database connection established successfully
+[2025-08-02 16:10:36] Initializing Product class\n[2025-08-02 16:10:36] Database connection successful\n[2025-08-02 16:10:36] Initializing Product class\n[2025-08-02 16:10:36] Database connection successful\n[2025-08-02 16:10:45] Attempting database connection...
+[2025-08-02 16:10:45] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:45] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:45] Database connection test successful
+[2025-08-02 16:10:45] Database connection established successfully
+[2025-08-02 16:10:45] Auth class - Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:10:45] Login process - Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:10:45] Attempting database connection...
+[2025-08-02 16:10:45] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:45] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:45] Database connection test successful
+[2025-08-02 16:10:45] Database connection established successfully
+[2025-08-02 16:10:45] Initializing Product class\n[2025-08-02 16:10:45] Database connection successful\n[2025-08-02 16:10:45] Initializing Product class\n[2025-08-02 16:10:45] Database connection successful\n[2025-08-02 16:10:49] Attempting database connection...
+[2025-08-02 16:10:49] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:49] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:49] Database connection test successful
+[2025-08-02 16:10:49] Database connection established successfully
+[2025-08-02 16:10:49] Initializing Product class\n[2025-08-02 16:10:49] Database connection successful\n[2025-08-02 16:10:49] Initializing Product class\n[2025-08-02 16:10:49] Database connection successful\n[2025-08-02 16:10:51] Attempting database connection...
+[2025-08-02 16:10:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:51] Database connection test successful
+[2025-08-02 16:10:51] Database connection established successfully
+[2025-08-02 16:10:51] Attempting database connection...
+[2025-08-02 16:10:51] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:51] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:51] Database connection test successful
+[2025-08-02 16:10:51] Database connection established successfully
+[2025-08-02 16:10:52] Attempting database connection...
+[2025-08-02 16:10:52] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:52] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:52] Database connection test successful
+[2025-08-02 16:10:52] Database connection established successfully
+[2025-08-02 16:10:59] Attempting database connection...
+[2025-08-02 16:10:59] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:10:59] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:10:59] Database connection test successful
+[2025-08-02 16:10:59] Database connection established successfully
+[2025-08-02 16:10:59] Initializing Product class\n[2025-08-02 16:10:59] Database connection successful\n[2025-08-02 16:10:59] Initializing Product class\n[2025-08-02 16:10:59] Database connection successful\n[2025-08-02 16:11:01] Attempting database connection...
+[2025-08-02 16:11:01] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:01] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:01] Database connection test successful
+[2025-08-02 16:11:01] Database connection established successfully
+[2025-08-02 16:11:01] Attempting database connection...
+[2025-08-02 16:11:01] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:01] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:01] Database connection test successful
+[2025-08-02 16:11:01] Database connection established successfully
+[2025-08-02 16:11:02] Attempting database connection...
+[2025-08-02 16:11:02] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:02] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:02] Database connection test successful
+[2025-08-02 16:11:02] Database connection established successfully
+[2025-08-02 16:11:02] Initializing Product class\n[2025-08-02 16:11:02] Database connection successful\n[2025-08-02 16:11:02] Initializing Product class\n[2025-08-02 16:11:02] Database connection successful\n[2025-08-02 16:11:03] Attempting database connection...
+[2025-08-02 16:11:03] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:03] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:03] Database connection test successful
+[2025-08-02 16:11:03] Database connection established successfully
+[2025-08-02 16:11:03] Initializing Product class\n[2025-08-02 16:11:03] Database connection successful\n[2025-08-02 16:11:03] Session status: 2
+[2025-08-02 16:11:03] Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:11:03] Session data: Array
+(
+    [last_regeneration] => 1754143834
+    [csrf_token] => 6e49883629850793789e062566ac45636185e47325c189664b79658aeb6199d3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+    [seen_notifications] => Array
+        (
+        )
+
+)
+
+[2025-08-02 16:11:03] User ID: 2
+[2025-08-02 16:11:03] Initializing Product class for user 2
+[2025-08-02 16:11:03] Initializing Product class\n[2025-08-02 16:11:03] No PDO provided, requiring database.php\n[2025-08-02 16:11:03] Database connection successful\n[2025-08-02 16:11:03] Fetching products for user ID: 2
+[2025-08-02 16:11:03] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 16:11:03] Number of products found: 1
+[2025-08-02 16:11:03] Successfully retrieved 1 products for user 2
+[2025-08-02 16:11:03] Product IDs: 7
+[2025-08-02 16:11:09] Attempting database connection...
+[2025-08-02 16:11:09] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:09] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:09] Database connection test successful
+[2025-08-02 16:11:09] Database connection established successfully
+[2025-08-02 16:11:09] Initializing Product class\n[2025-08-02 16:11:09] Database connection successful\n[2025-08-02 16:11:09] Delete product request received\n[2025-08-02 16:11:13] Attempting database connection...
+[2025-08-02 16:11:13] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:13] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:13] Database connection test successful
+[2025-08-02 16:11:13] Database connection established successfully
+[2025-08-02 16:11:13] Initializing Product class\n[2025-08-02 16:11:13] Database connection successful\n[2025-08-02 16:11:13] Session status: 2
+[2025-08-02 16:11:13] Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:11:13] Session data: Array
+(
+    [last_regeneration] => 1754143834
+    [csrf_token] => 6e49883629850793789e062566ac45636185e47325c189664b79658aeb6199d3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+    [seen_notifications] => Array
+        (
+        )
+
+)
+
+[2025-08-02 16:11:13] User ID: 2
+[2025-08-02 16:11:13] Initializing Product class for user 2
+[2025-08-02 16:11:13] Initializing Product class\n[2025-08-02 16:11:13] No PDO provided, requiring database.php\n[2025-08-02 16:11:13] Database connection successful\n[2025-08-02 16:11:13] Fetching products for user ID: 2
+[2025-08-02 16:11:13] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 16:11:13] Number of products found: 1
+[2025-08-02 16:11:13] Successfully retrieved 1 products for user 2
+[2025-08-02 16:11:13] Product IDs: 7
+[2025-08-02 16:11:15] Attempting database connection...
+[2025-08-02 16:11:15] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:15] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:15] Database connection test successful
+[2025-08-02 16:11:15] Database connection established successfully
+[2025-08-02 16:11:15] Initializing Product class\n[2025-08-02 16:11:15] Database connection successful\n[2025-08-02 16:11:15] Session status: 2
+[2025-08-02 16:11:15] Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:11:15] Session data: Array
+(
+    [last_regeneration] => 1754143834
+    [csrf_token] => 6e49883629850793789e062566ac45636185e47325c189664b79658aeb6199d3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+    [seen_notifications] => Array
+        (
+        )
+
+)
+
+[2025-08-02 16:11:15] User ID: 2
+[2025-08-02 16:11:15] Initializing Product class for user 2
+[2025-08-02 16:11:15] Initializing Product class\n[2025-08-02 16:11:15] No PDO provided, requiring database.php\n[2025-08-02 16:11:15] Database connection successful\n[2025-08-02 16:11:15] Fetching products for user ID: 2
+[2025-08-02 16:11:15] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 16:11:15] Number of products found: 1
+[2025-08-02 16:11:15] Successfully retrieved 1 products for user 2
+[2025-08-02 16:11:15] Product IDs: 7
+[2025-08-02 16:11:19] Attempting database connection...
+[2025-08-02 16:11:19] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:19] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:19] Database connection test successful
+[2025-08-02 16:11:19] Database connection established successfully
+[2025-08-02 16:11:19] Initializing Product class\n[2025-08-02 16:11:19] Database connection successful\n[2025-08-02 16:11:19] Delete product request received\n[2025-08-02 16:11:20] Attempting database connection...
+[2025-08-02 16:11:20] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:20] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:20] Database connection test successful
+[2025-08-02 16:11:20] Database connection established successfully
+[2025-08-02 16:11:21] Attempting database connection...
+[2025-08-02 16:11:21] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:21] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:21] Database connection test successful
+[2025-08-02 16:11:21] Database connection established successfully
+[2025-08-02 16:11:23] Attempting database connection...
+[2025-08-02 16:11:23] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:23] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:23] Database connection test successful
+[2025-08-02 16:11:23] Database connection established successfully
+[2025-08-02 16:11:26] Attempting database connection...
+[2025-08-02 16:11:26] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:11:26] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:11:26] Database connection test successful
+[2025-08-02 16:11:26] Database connection established successfully
+[2025-08-02 16:11:26] Initializing Product class\n[2025-08-02 16:11:26] Database connection successful\n[2025-08-02 16:11:26] Session status: 2
+[2025-08-02 16:11:26] Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:11:26] Session data: Array
+(
+    [last_regeneration] => 1754143834
+    [csrf_token] => 6e49883629850793789e062566ac45636185e47325c189664b79658aeb6199d3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+    [seen_notifications] => Array
+        (
+        )
+
+)
+
+[2025-08-02 16:11:26] User ID: 2
+[2025-08-02 16:11:26] Initializing Product class for user 2
+[2025-08-02 16:11:26] Initializing Product class\n[2025-08-02 16:11:26] No PDO provided, requiring database.php\n[2025-08-02 16:11:26] Database connection successful\n[2025-08-02 16:11:26] Fetching products for user ID: 2
+[2025-08-02 16:11:26] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 16:11:26] Number of products found: 1
+[2025-08-02 16:11:26] Successfully retrieved 1 products for user 2
+[2025-08-02 16:11:26] Product IDs: 7
+[2025-08-02 16:13:02] Attempting database connection...
+[2025-08-02 16:13:02] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:02] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:02] Database connection test successful
+[2025-08-02 16:13:02] Database connection established successfully
+[2025-08-02 16:13:02] Initializing Product class\n[2025-08-02 16:13:02] Database connection successful\n[2025-08-02 16:13:02] Initializing Product class\n[2025-08-02 16:13:02] Database connection successful\n[2025-08-02 16:13:06] Attempting database connection...
+[2025-08-02 16:13:06] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:06] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:06] Database connection test successful
+[2025-08-02 16:13:06] Database connection established successfully
+[2025-08-02 16:13:06] Initializing Product class\n[2025-08-02 16:13:06] Database connection successful\n[2025-08-02 16:13:06] Initializing Product class\n[2025-08-02 16:13:06] Database connection successful\n[2025-08-02 16:13:08] Attempting database connection...
+[2025-08-02 16:13:08] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:08] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:08] Database connection test successful
+[2025-08-02 16:13:08] Database connection established successfully
+[2025-08-02 16:13:08] Attempting database connection...
+[2025-08-02 16:13:08] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:08] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:08] Database connection test successful
+[2025-08-02 16:13:08] Database connection established successfully
+[2025-08-02 16:13:15] Attempting database connection...
+[2025-08-02 16:13:15] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:15] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:15] Database connection test successful
+[2025-08-02 16:13:15] Database connection established successfully
+[2025-08-02 16:13:15] Initializing Product class\n[2025-08-02 16:13:15] Database connection successful\n[2025-08-02 16:13:15] Initializing Product class\n[2025-08-02 16:13:15] Database connection successful\n[2025-08-02 16:13:18] Attempting database connection...
+[2025-08-02 16:13:18] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:18] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:18] Database connection test successful
+[2025-08-02 16:13:18] Database connection established successfully
+[2025-08-02 16:13:18] Attempting database connection...
+[2025-08-02 16:13:18] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:18] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:18] Database connection test successful
+[2025-08-02 16:13:18] Database connection established successfully
+[2025-08-02 16:13:19] Attempting database connection...
+[2025-08-02 16:13:19] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:19] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:19] Database connection test successful
+[2025-08-02 16:13:19] Database connection established successfully
+[2025-08-02 16:13:38] Attempting database connection...
+[2025-08-02 16:13:38] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:38] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:38] Database connection test successful
+[2025-08-02 16:13:38] Database connection established successfully
+[2025-08-02 16:13:38] Initializing Product class\n[2025-08-02 16:13:38] Database connection successful\n[2025-08-02 16:13:38] Session status: 2
+[2025-08-02 16:13:38] Session ID: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:13:38] Session data: Array
+(
+    [last_regeneration] => 1754143834
+    [csrf_token] => 6e49883629850793789e062566ac45636185e47325c189664b79658aeb6199d3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+    [seen_notifications] => Array
+        (
+        )
+
+)
+
+[2025-08-02 16:13:38] User ID: 2
+[2025-08-02 16:13:38] Initializing Product class for user 2
+[2025-08-02 16:13:38] Initializing Product class\n[2025-08-02 16:13:38] No PDO provided, requiring database.php\n[2025-08-02 16:13:38] Database connection successful\n[2025-08-02 16:13:38] Fetching products for user ID: 2
+[2025-08-02 16:13:38] SQL Query: SELECT * FROM products WHERE user_id = ? AND status != 'deleted' ORDER BY created_at DESC
+[2025-08-02 16:13:38] Number of products found: 1
+[2025-08-02 16:13:38] Successfully retrieved 1 products for user 2
+[2025-08-02 16:13:38] Product IDs: 7
+[2025-08-02 16:13:41] Attempting database connection...
+[2025-08-02 16:13:41] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:41] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:41] Database connection test successful
+[2025-08-02 16:13:41] Database connection established successfully
+[2025-08-02 16:13:41] Initializing Product class\n[2025-08-02 16:13:41] Database connection successful\n[2025-08-02 16:13:41] Delete product request received\n[2025-08-02 16:13:42] Logout - Session ID before logout: 8ns1aa51e76jc6j4kjclu65koh
+[2025-08-02 16:13:42] Logout - Session data before logout: Array
+(
+    [last_regeneration] => 1754143834
+    [csrf_token] => 6e49883629850793789e062566ac45636185e47325c189664b79658aeb6199d3
+    [user_id] => 2
+    [user_name] => Utkarsh Saxena
+    [user_email] => utkarshsxn12@gmail.com
+    [is_admin] => 
+    [seen_notifications] => Array
+        (
+        )
+
+)
+
+[2025-08-02 16:13:42] Logout - Session destroyed\n[2025-08-02 16:13:42] Attempting database connection...
+[2025-08-02 16:13:42] Connection params - Host: 127.0.0.1:3306, Database: rentxchange, Username: root
+[2025-08-02 16:13:42] DSN: mysql:host=127.0.0.1:3306;dbname=rentxchange;charset=utf8mb4
+[2025-08-02 16:13:42] Database connection test successful
+[2025-08-02 16:13:42] Database connection established successfully
+[2025-08-02 16:13:42] Initializing Product class\n[2025-08-02 16:13:42] Database connection successful\n[2025-08-02 16:13:42] Initializing Product class\n[2025-08-02 16:13:42] Database connection successful\n
