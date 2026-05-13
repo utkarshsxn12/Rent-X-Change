@@ -51,23 +51,9 @@ RentBuddy is a modern smart rental exchange platform that allows users to list, 
 * Improve accessibility of short-term rentals
 * Provide efficient and smart rental tracking
 
-## 📷 Screenshots
 
-*Add your project screenshots here.*
-
-## ⚙️ Installation
-
-```bash
-git clone <your-repository-link>
-cd RentBuddy
-```
-
-Open the project in your local server environment (XAMPP/WAMP).
 
 ## 🤝 Contributing
 
 Contributions are welcome. Feel free to fork the repository and submit pull requests.
 
-## 📄 License
-
-This project is for educational and learning purposes.
